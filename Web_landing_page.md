@@ -24,8 +24,9 @@
 
 ## Detail 1 & 2 
 
-**Tạo Ngay** : Mở page đăng kí , nếu đã đăng nhập rồi thì ......... (hỏi lại).
-**Các button còn lại** : Trùng lại với cái button đã định nghĩa ở **Top**.
+- **Tạo Ngay** : Mở page đăng kí , nếu đã đăng nhập rồi thì ......... (hỏi lại).
+
+- **Các button còn lại** : Trùng lại với cái button đã định nghĩa ở **Top**.
 
 ## Sign up
 
