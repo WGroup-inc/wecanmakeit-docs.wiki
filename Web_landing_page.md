@@ -34,5 +34,5 @@
 ![Features](https://user-images.githubusercontent.com/34368022/85189286-e224d980-b2d7-11ea-9735-b814395e1fce.png)
 #### Spec:
 - **Mẫu**: Mở đến trang mẫu ứng dụng.
-- **Thông tin**: Mở đến trang thông tin của **WeDoo*.
+- **Thông tin**: Mở đến trang thông tin của **WeDoo**.
 - **Trợ giúp**: Mở đến trang FAQ.
